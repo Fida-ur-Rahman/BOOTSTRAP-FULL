@@ -27,5 +27,3 @@ This project showcases the full use of Bootstrap to create a responsive, mobile-
 - Modals
 - Grid system
 - Utility classes
-
-## Folder Structure
